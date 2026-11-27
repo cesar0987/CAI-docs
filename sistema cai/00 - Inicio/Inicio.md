@@ -84,6 +84,7 @@ related:
 - [[04.05 Auditoría de Datos Sensibles]]
 - [[04.06 Consentimientos y Privacidad]]
 - [[04.07 Checklist Legal y Respuesta a Incidentes]]
+- [[04.09 Informe de Auditoría de Seguridad]]
 
 ### `05 - Proceso de Desarrollo`
 - [[05.01 Flujo de Trabajo]]
